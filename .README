@@ -1,0 +1,13 @@
+# ML Project
+
+## Manage packages with uv
+```bash
+uv add numpy pandas scikit-learn # Add Packages
+uv sync            # creates .venv and installs exactly what's in uv.lock
+```
+
+## Run App
+
+```bash
+uv run python main.py
+```
